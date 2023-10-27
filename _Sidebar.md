@@ -6,4 +6,13 @@
 
 <img width="200" alt="coffee" src="https://raw.githubusercontent.com/yy1300326388/yy1300326388/main/images/pay_qr_code/pay_qr_code.png">
 
+### 支持名单
+
+|支持者|金额|
+|--|--|
+|歌**|88|
+|Co**|66|
+|At**|200|
+|向**|200|
+
 
