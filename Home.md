@@ -1,4 +1,4 @@
-感谢几年以来的关注和支持，经过百万项目实践，现推出了大家期待已久 **【🚀 [GroMore  Pro 版](https://flutterads.github.io/site/)】**
+感谢几年以来的关注和支持，经过百万项目实践，现推出了大家期待已久的 **【🚀 [GroMore  Pro 版](https://flutterads.github.io/site/)】**
 
 ## 📃 集成文档
 * [入门使用](https://github.com/FlutterAds/flutter_gromore_ads/wiki/%E5%85%A5%E9%97%A8%E4%BD%BF%E7%94%A8)
